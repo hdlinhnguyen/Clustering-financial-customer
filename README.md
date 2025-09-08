@@ -10,7 +10,8 @@
 - Apply principal component analysis (PCA) to reduce high-dimensional data.
 
 ## Data:
-This dataset tracks all sorts of behaviors related to household earnings, savings, and spending money in the U.S.[Code Book](https://sda.berkeley.edu/sdaweb/docs/scfcomb2019/DOC/hcbk.htm). 
+This dataset tracks all sorts of behaviors related to household earnings, savings, and spending money in the U.S.
+[Online resource](https://sda.berkeley.edu/sdaweb/docs/scfcomb2019/DOC/hcbk.htm). 
 Reference: World Quant University 
 
 ## Machine Learning algorithms:
